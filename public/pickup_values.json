@@ -1,130 +1,130 @@
 [
   {
     "team":"ANA",
-    "pickup_value":1.19921875
+    "pickup_value":1.50390625
   },
   {
     "team":"BOS",
-    "pickup_value":1.7265625
+    "pickup_value":1.33984375
   },
   {
     "team":"BUF",
-    "pickup_value":2.1015625
+    "pickup_value":0.35546875
   },
   {
     "team":"CAR",
-    "pickup_value":1.57421875
+    "pickup_value":0.57421875
   },
   {
     "team":"CBJ",
-    "pickup_value":1.19921875
+    "pickup_value":1.1640625
   },
   {
     "team":"CGY",
-    "pickup_value":1.19921875
+    "pickup_value":1.50390625
   },
   {
     "team":"CHI",
-    "pickup_value":2.1015625
+    "pickup_value":1.33984375
   },
   {
     "team":"COL",
-    "pickup_value":1.40234375
+    "pickup_value":0.6953125
   },
   {
     "team":"DAL",
-    "pickup_value":1.8671875
+    "pickup_value":0.6953125
   },
   {
     "team":"DET",
-    "pickup_value":1.19921875
+    "pickup_value":0.6953125
   },
   {
     "team":"EDM",
-    "pickup_value":2.1015625
+    "pickup_value":1.45703125
   },
   {
     "team":"FLA",
-    "pickup_value":0.76171875
+    "pickup_value":0.6953125
   },
   {
     "team":"LAK",
-    "pickup_value":1.19921875
+    "pickup_value":1.26953125
   },
   {
     "team":"MIN",
-    "pickup_value":1.19921875
+    "pickup_value":2.1484375
   },
   {
     "team":"MTL",
-    "pickup_value":2.62109375
+    "pickup_value":1.3828125
   },
   {
     "team":"NJD",
-    "pickup_value":1.19921875
+    "pickup_value":1.50390625
   },
   {
     "team":"NSH",
-    "pickup_value":0.76171875
+    "pickup_value":0.6953125
   },
   {
     "team":"NYI",
-    "pickup_value":1.19921875
+    "pickup_value":1.50390625
   },
   {
     "team":"NYR",
-    "pickup_value":1.88671875
+    "pickup_value":0.6953125
   },
   {
     "team":"OTT",
-    "pickup_value":1.19921875
+    "pickup_value":1.50390625
   },
   {
     "team":"PHI",
-    "pickup_value":1.19921875
+    "pickup_value":0.6953125
   },
   {
     "team":"PIT",
-    "pickup_value":1.57421875
+    "pickup_value":0.6953125
   },
   {
     "team":"SEA",
-    "pickup_value":0.671875
+    "pickup_value":1.50390625
   },
   {
     "team":"SJS",
-    "pickup_value":0.76171875
+    "pickup_value":1.50390625
   },
   {
     "team":"STL",
-    "pickup_value":2.1015625
+    "pickup_value":0.6953125
   },
   {
     "team":"TBL",
-    "pickup_value":1.8671875
+    "pickup_value":0.6953125
   },
   {
     "team":"TOR",
-    "pickup_value":1.19921875
+    "pickup_value":1.26953125
   },
   {
     "team":"UTA",
-    "pickup_value":2.18359375
+    "pickup_value":1.50390625
   },
   {
     "team":"VAN",
-    "pickup_value":2.55859375
+    "pickup_value":1.33984375
   },
   {
     "team":"VGK",
-    "pickup_value":1.19921875
+    "pickup_value":1.45703125
   },
   {
     "team":"WPG",
-    "pickup_value":1.19921875
+    "pickup_value":1.50390625
   },
   {
     "team":"WSH",
-    "pickup_value":1.19921875
+    "pickup_value":0.6953125
   }
 ]
