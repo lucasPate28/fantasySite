@@ -6,6 +6,7 @@ import Navbar from "./components/NavBar";
 import Home from "./Home";
 import Schedule from "./Schedule";
 import PlayerSearch from "./PlayerSearch";
+import TradeCalculator from "./TradeCalculator";
  
 function Layout() {
   return (
@@ -15,6 +16,7 @@ function Layout() {
         <Route path="/" element={<Home />} />
         <Route path="/schedule" element={<Schedule />} />
         <Route path="/playersearch" element={<PlayerSearch />} />
+        <Route path="/tradecalculator" element={<TradeCalculator />} />
       </Routes>
     </>
   );

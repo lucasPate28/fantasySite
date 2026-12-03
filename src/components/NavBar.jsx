@@ -4,6 +4,7 @@ const links = [
   { label: "Home", href: "/" },
   { label: "Schedule", href: "/schedule" },
   { label: "Player Search", href: "/playersearch" },
+  { label: "Trade Calculator", href: "/tradecalculator" },
 ];
  
 export default function Navbar() {
